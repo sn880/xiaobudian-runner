@@ -1,0 +1,106 @@
+{
+  "adb_serial": "127.0.0.1:16384",
+  "mumu_manager": "D:\\Program Files\\Netease\\MuMuPlayer-12.0\\nx_main\\MuMuManager.exe",
+  "mumu_instance": 0,
+  "package": "run.xbud.android",
+  "launch_activity": "run.xbud.android/.mvp.ui.other.SplashActivity",
+  "hal_main": "/vendor/bin/hw/android.hardware.sensors@2.1-service.multihal",
+  "hal_impl": "/system/vendor/lib64/hw/android.hardware.sensors@2.1-impl.kona.so",
+  "hal_backup": "/vendor/bin/hw/sensors_hal.real",
+  "hal_lib_dir": "/vendor/lib64",
+  "hal_service": "vendor.sensors-hal-2-1-multihal",
+  "fence": [
+    {
+      "lat": 30.000918,
+      "lng": 120.001123
+    },
+    {
+      "lat": 29.99869,
+      "lng": 120.000312
+    },
+    {
+      "lat": 29.999082,
+      "lng": 119.998877
+    },
+    {
+      "lat": 30.00131,
+      "lng": 119.999688
+    }
+  ],
+  "checkpoints": [
+    {
+      "pid": 10001,
+      "name": "示例打卡点1",
+      "lat": 30.00048,
+      "lng": 120.000284
+    },
+    {
+      "pid": 10002,
+      "name": "示例打卡点2",
+      "lat": 29.999916,
+      "lng": 120.000339
+    },
+    {
+      "pid": 10003,
+      "name": "示例打卡点3",
+      "lat": 29.999468,
+      "lng": 119.999925
+    },
+    {
+      "pid": 10004,
+      "name": "示例打卡点4",
+      "lat": 29.999755,
+      "lng": 119.999615
+    },
+    {
+      "pid": 10005,
+      "name": "示例打卡点5",
+      "lat": 30.000381,
+      "lng": 119.999837
+    }
+  ],
+  "start_point": {
+    "lat": 29.999916,
+    "lng": 120.000339
+  },
+  "center": {
+    "lat": 30.0,
+    "lng": 120.0
+  },
+  "rules": {
+    "min_distance_m": 2500,
+    "pace_min_s": 210,
+    "pace_max_s": 600,
+    "step_freq_min": 50,
+    "step_freq_max": 300
+  },
+  "ui": {
+    "density": 480,
+    "tap_run_fab": [
+      540,
+      1812
+    ],
+    "tap_play": [
+      540,
+      1715
+    ],
+    "tap_panel": [
+      95,
+      1388
+    ],
+    "tap_pause": [
+      540,
+      1652
+    ],
+    "longpress_end": [
+      352,
+      1680,
+      2500
+    ],
+    "tap_confirm_end": [
+      282,
+      1785
+    ]
+  },
+  "warmup_ms": 300
+}

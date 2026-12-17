@@ -1,0 +1,8 @@
+# 核心脚本（轨迹生成 / 围栏 / 驱动 / UI 点击）只用 Python 标准库。
+#
+# 仅部署 HAL 步频注入时需要（native/install_hook.py 解析 ELF）：
+pyelftools>=0.29
+#
+# 以下仅 experimental/ 里的研究工具需要：
+cryptography>=41.0
+Pillow>=9.0

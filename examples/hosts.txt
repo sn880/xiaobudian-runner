@@ -1,0 +1,6 @@
+127.0.0.1       localhost
+::1             ip6-localhost
+127.0.0.1       apilocate.amap.com
+127.0.0.1       restsdk.amap.com
+127.0.0.1       mobile.amap.com
+127.0.0.1       a.amap.com

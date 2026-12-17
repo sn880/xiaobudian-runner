@@ -1,0 +1,30 @@
+# 本地配置与运行产物
+config.json
+out/
+build/
+captures/
+*.log
+*.png
+*.gpx
+
+# 二进制 / 大文件（不要提交进仓库）
+*.apk
+*.so
+*.elf
+*.o
+*.db
+*.mitm
+*.ab
+*.xml
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
